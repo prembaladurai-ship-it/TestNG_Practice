@@ -1,0 +1,13 @@
+com\testng\demo\EmailReportSender$1.class
+com\testng\demo\CombinedTest.class
+com\testng\pages\RegistrationPage.class
+com\testng\demo\EmailReportSender.class
+com\testng\pages\LoginPage.class
+com\testng\demo\AppTest.class
+com\testng\demo\SampleTest.class
+com\testng\demo\BaseTest.class
+com\testng\pages\SearchPage.class
+com\testng\Utils\DriverUtils.class
+com\testng\demo\SearchTest.class
+com\testng\demo\LoginTest.class
+com\testng\demo\RegistrationTest.class

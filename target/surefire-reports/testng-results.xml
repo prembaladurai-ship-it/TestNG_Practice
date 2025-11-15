@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-04T19:04:55 IST" name="Demo Test Suite" finished-at="2025-11-04T19:06:42 IST" duration-ms="107278">
+    <groups>
+      <group name="search">
+        <method signature="CombinedTest.testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@59fd97a8]" name="testSearchFunctionality" class="com.testng.demo.CombinedTest"/>
+        <method signature="CombinedTest.testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@6d763516]" name="testSearchFunctionality" class="com.testng.demo.CombinedTest"/>
+      </group> <!-- search -->
+      <group name="smoke">
+        <method signature="CombinedTest.testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@59fd97a8]" name="testSearchFunctionality" class="com.testng.demo.CombinedTest"/>
+        <method signature="CombinedTest.testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@6d763516]" name="testSearchFunctionality" class="com.testng.demo.CombinedTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-11-04T19:04:55 IST" name="Registration, Login and Test" finished-at="2025-11-04T19:06:26 IST" duration-ms="90876">
+      <class name="com.testng.demo.CombinedTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:04:55 IST" name="setup" finished-at="2025-11-04T19:04:58 IST" duration-ms="3197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testUserRegistration()[pri:1, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:04:58 IST" name="testUserRegistration" finished-at="2025-11-04T19:05:03 IST" duration-ms="5440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserRegistration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:03 IST" name="teardown" finished-at="2025-11-04T19:05:04 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:04 IST" name="setup" finished-at="2025-11-04T19:05:06 IST" duration-ms="2328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testUserLogin(java.lang.String,java.lang.String)[pri:2, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:06 IST" name="testUserLogin" finished-at="2025-11-04T19:05:14 IST" duration-ms="8522" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john.doe@example.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:14 IST" name="teardown" finished-at="2025-11-04T19:05:15 IST" duration-ms="296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:15 IST" name="setup" finished-at="2025-11-04T19:05:17 IST" duration-ms="2297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:17 IST" name="testSearchFunctionality" finished-at="2025-11-04T19:05:22 IST" duration-ms="5044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchFunctionality -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:22 IST" name="teardown" finished-at="2025-11-04T19:05:22 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:22 IST" name="setup" finished-at="2025-11-04T19:05:24 IST" duration-ms="2090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:24 IST" name="testSearchFunctionality" finished-at="2025-11-04T19:05:29 IST" duration-ms="4148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchFunctionality -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:29 IST" name="teardown" finished-at="2025-11-04T19:05:29 IST" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:29 IST" name="setup" finished-at="2025-11-04T19:05:30 IST" duration-ms="1493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:05:30 IST" name="testSearchFunctionality" finished-at="2025-11-04T19:06:25 IST" duration-ms="55126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchFunctionality -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:06:25 IST" name="teardown" finished-at="2025-11-04T19:06:26 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.testng.demo.CombinedTest -->
+    </test> <!-- Registration, Login and Test -->
+    <test started-at="2025-11-04T19:06:26 IST" name="SmokeTests" finished-at="2025-11-04T19:06:42 IST" duration-ms="16338">
+      <class name="com.testng.demo.CombinedTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:26 IST" name="setup" finished-at="2025-11-04T19:06:27 IST" duration-ms="1393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:27 IST" name="testSearchFunctionality" finished-at="2025-11-04T19:06:31 IST" duration-ms="3921" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchFunctionality -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:31 IST" name="teardown" finished-at="2025-11-04T19:06:31 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:31 IST" name="setup" finished-at="2025-11-04T19:06:33 IST" duration-ms="1495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:33 IST" name="testSearchFunctionality" finished-at="2025-11-04T19:06:36 IST" duration-ms="3678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchFunctionality -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:36 IST" name="teardown" finished-at="2025-11-04T19:06:37 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:37 IST" name="setup" finished-at="2025-11-04T19:06:38 IST" duration-ms="1322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchFunctionality()[pri:3, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:38 IST" name="testSearchFunctionality" finished-at="2025-11-04T19:06:42 IST" duration-ms="3910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchFunctionality -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testng.demo.CombinedTest@6d763516]" started-at="2025-11-04T19:06:42 IST" name="teardown" finished-at="2025-11-04T19:06:42 IST" duration-ms="192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:com.testng.demo.CombinedTest@59fd97a8]" started-at="2025-11-04T19:06:42 IST" name="tearDownSuite" finished-at="2025-11-04T19:06:43 IST" duration-ms="720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownSuite -->
+      </class> <!-- com.testng.demo.CombinedTest -->
+    </test> <!-- SmokeTests -->
+  </suite> <!-- Demo Test Suite -->
+</testng-results>
